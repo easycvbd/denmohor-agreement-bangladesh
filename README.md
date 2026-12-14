@@ -1,51 +1,33 @@
-# Denmohor Agreement Bangladesh — Easy CV BD | দেনমোহর চুক্তিপত্র ফরম্যাট
+# দেনমোহর চুক্তিপত্র ফরম্যাট — Denmohor Agreement Bangladesh
 
-**Denmohor (dower) agreement format and generator for Bangladesh.** Document the agreed denmohor amount and payment terms with the Easy CV BD legal generator, then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+বিয়ের সময় সম্মত **দেনমোহর (মোহরানা)**-এর পরিমাণ ও পরিশোধের শর্ত লিখিতভাবে রাখা দুই পরিবারের জন্যই স্বস্তির। Easy CV BD-এর এই generator দিয়ে কনে-বরের তথ্য, মোট দেনমোহর, উসুল ও বাকি অংশসহ পরিষ্কার একটি **দেনমোহর চুক্তিপত্র** তৈরি করে print করা যায়।
 
-**বাংলাদেশের জন্য দেনমোহর চুক্তিপত্র ফরম্যাট ও জেনারেটর।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে সম্মত দেনমোহরের পরিমাণ ও পরিশোধের শর্ত নথিভুক্ত করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[দেনমোহর চুক্তিপত্র তৈরি করুন](https://easycvbd.com/legal/dhenmohor_agreement.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## চুক্তিতে যা যা থাকে
 
-👉 https://easycvbd.com/legal/dhenmohor_agreement.php
+- **কনে ও বরের পরিচয়** — নাম, পিতা-মাতা ও ঠিকানাসহ সম্পূর্ণ বিবরণ
+- **মোট দেনমোহরের পরিমাণ** — অঙ্কে ও কথায়, যাতে পরিমাণ নিয়ে দ্বিমত না থাকে
+- **উসুল (prompt) ও বাকি (deferred)** — কতটা পরিশোধিত আর কতটা বাকি, আলাদা করে উল্লেখ
+- **পরিশোধের শর্ত** — বাকি অর্থ কখন ও কীভাবে দেওয়া হবে তার বিবরণ
+- **সাক্ষী ও স্বাক্ষর** — উভয় পক্ষ ও সাক্ষীদের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator খুলে কনে-বর ও দেনমোহরের তথ্য পূরণ করুন।
+2. পরিমাণ ও উসুল-বাকির হিসাব যাচাই করে download/print করুন।
+3. সাক্ষীসহ উভয় পক্ষ স্বাক্ষর করে এক কপি করে সংরক্ষণ করুন।
 
-- Denmohor agreement format for BD marriages
-- Amount, prompt/deferred and payment terms sections
-- Fill-in generator, print-ready output
-- Mobile and computer friendly
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**দেনমোহর কি কাবিননামায় উল্লেখ থাকে?**
+হ্যাঁ, কাবিননামায় দেনমোহর লেখা থাকে; এই চুক্তিপত্র তার পাশাপাশি পরিশোধের শর্ত স্পষ্ট রাখে।
 
-- BD বিবাহের জন্য দেনমোহর চুক্তিপত্র ফরম্যাট
-- পরিমাণ, উসুল/বাকি ও পরিশোধের শর্ত সেকশন
-- পূরণযোগ্য জেনারেটর, প্রিন্ট-রেডি আউটপুট
-- মোবাইল ও কম্পিউটারে চলে
+**পরিমাণ লিখতে ভুল হলে?**
+স্বাক্ষরের আগে অঙ্ক ও কথায় লেখা পরিমাণ মিলিয়ে দেখুন; প্রয়োজনে সংশোধন করে নতুন করে print করুন।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া; জটিল বিষয়ে আইনজীবীর পরামর্শ নিন।*
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter bride/groom and denmohor details. / কনে/বর ও দেনমোহরের তথ্য দিন।
-3. Download/print and sign with witnesses. / ডাউনলোড/প্রিন্ট করে সাক্ষীসহ স্বাক্ষর করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-denmohor agreement bangladesh, dower agreement format, দেনমোহর চুক্তিপত্র, মোহরানা চুক্তি ফরম্যাট, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only.
-**Is denmohor recorded in kabinnama?** Yes, also keep this agreement copy.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড।
-**দেনমোহর কি কাবিননামায় থাকে?** হ্যাঁ, এই চুক্তির কপিও রাখুন।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
